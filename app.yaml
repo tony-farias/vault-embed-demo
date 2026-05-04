@@ -1,7 +1,7 @@
 command:
-  - "npx"
-  - "serve"
-  - "-s"
-  - "dist"
-  - "-l"
+  - "python"
+  - "-m"
+  - "http.server"
   - "8000"
+  - "--directory"
+  - "dist"
